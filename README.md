@@ -2,10 +2,15 @@
 I’m a **full-stack developer** specializing in **scalable, user-friendly applications** using the **MERN stack** (MongoDB, Express.js, React, Node.js).
 
 ### Collaboration Interests
-- **SaaS platforms** and **open-source projects** focused on user experience and complex data management with tools like **Redux Toolkit**.
+- **Production SaaS platforms** and **scalable system design** — architecting multi-tenant backends, payment integrations, and complex data workflows with **Redux Toolkit**, **TanStack Query**, and **tRPC**.
+- **Team-level engineering** — code reviews, mentoring junior devs, setting up CI/CD pipelines, and owning features end-to-end from spec to deploy.
 
 ### Exploring New Technologies
-- **React Native** for mobile development, **serverless architectures** (e.g., **AWS Lambda**), and **GraphQL** for API efficiency.
+- **Java** — backend services, Spring Boot, and enterprise-grade APIs.
+- **Flutter** — cross-platform mobile development with a single codebase.
+- **AI agents** — building autonomous workflows and integrating LLM tooling into production pipelines.
+- **Cloudflare** — Workers, D1, R2, and edge-first architecture for low-latency apps.
+- **React Native** — cross-platform mobile development with Expo Router and Server Components.
 
 I'm also an active problem-solver and enjoy honing my strategic thinking through **chess**.
 
@@ -68,12 +73,17 @@ I'm also an active problem-solver and enjoy honing my strategic thinking through
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
 
+## Projects
 
+### LocalVPN
+- **Description:** An on-device firewall and DNS network inspector for Android. It lets you see which domains apps contact in the background and block unwanted endpoints directly on your phone — no external VPN servers, no root access. Uses Android's `VpnService` locally (10.0.0.2) to inspect and filter DNS queries in memory, so traffic never routes through third-party servers. Supports live per-app DNS activity, wildcard rules (`*.example.com`), blocklist import/export, and multiple APK variants (arm64-v8a, armeabi-v7a, x86, x86_64, universal).
+- **Technologies:** Android (Kotlin/Java), VpnService, DNS filtering, Gradle
+- **Release:** [github.com/Nikhil012N/localvpn-app-release](https://github.com/Nikhil012N/localvpn-app-release)
 
-### Akeshya Next
-- **Description:** A modern web application built with Next.js, serving as a foundation for creating efficient web applications with a focus on performance and scalability. It leverages server-side rendering and static site generation for optimal loading times.
+### Vansh Tour and Travels
+- **Description:** A live travel booking website for a tours and travels business, featuring curated tour packages, destination listings, and enquiry/booking flows. Built for fast load times and mobile-first browsing so customers can explore and book trips from any device.
 - **Technologies:** Next.js, React, JavaScript, Tailwind CSS
-- **Live Demo:** [akeshya.vercel.app](https://akeshya.vercel.app)
+- **Live Site:** [vanshtourandtravels.in](https://www.vanshtourandtravels.in/)
 
 ### ShareMyFiles
 - **Description:** A fast, secure, and responsive web application for sharing files across multiple devices. It uses peer-to-peer (P2P) connections powered by PeerJS, allowing direct transfers without third-party servers. Users can generate QR codes, share via WhatsApp or Instagram, and connect multiple devices seamlessly for real-time sharing.  
